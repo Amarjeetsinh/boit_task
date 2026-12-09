@@ -5,8 +5,8 @@ backend/boit_global_env/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-# backend/.env
-# backend/.env.example
+backend/.env
+backend/.env.example
 
 # Node / Frontend
 frontend/node_modules/
