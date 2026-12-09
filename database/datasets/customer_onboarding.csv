@@ -1,0 +1,65 @@
+onboarding_id,customer_id,branch_id,application_code,customer_segment,onboarding_status,onboarding_channel,kyc_stage,application_date,decision_date,processing_days,rejection_reason,assigned_officer
+1,1,1,ONB-0001,SME,Approved,Branch,Completed,2026-06-04,2026-06-09,5,,R. Kapoor
+2,2,1,ONB-0002,Retail,Approved,Digital,Completed,2026-06-07,2026-06-10,3,,M. Delgado
+3,3,3,ONB-0003,SME,Rejected,Partner,Declined,2026-06-11,2026-06-16,5,Incomplete Beneficial Owner,S. Lindholm
+4,4,5,ONB-0004,Retail,Rejected,Digital,Declined,2026-06-14,2026-06-16,2,Identity Verification Failed,A. Chen
+5,5,2,ONB-0005,Corporate,Approved,Relationship Manager,Completed,2026-06-16,2026-06-22,6,,R. Kapoor
+6,6,4,ONB-0006,SME,Approved,Partner,Completed,2026-06-19,2026-06-24,5,,M. Delgado
+7,7,5,ONB-0007,SME,Rejected,Branch,Declined,2026-06-22,2026-06-26,4,Sanctions Screening Alert,S. Lindholm
+8,8,6,ONB-0008,Retail,Approved,Digital,Completed,2026-06-26,2026-06-29,3,,A. Chen
+9,9,1,ONB-0009,Corporate,Approved,Relationship Manager,Completed,2026-07-02,2026-07-08,6,,R. Kapoor
+10,10,2,ONB-0010,Retail,Approved,Digital,Completed,2026-07-05,2026-07-08,3,,M. Delgado
+11,11,3,ONB-0011,SME,Rejected,Branch,Declined,2026-07-09,2026-07-14,5,Insufficient Tax Filings,S. Lindholm
+12,12,3,ONB-0012,Retail,Approved,Partner,Completed,2026-07-12,2026-07-15,3,,A. Chen
+13,13,4,ONB-0013,SME,Approved,Branch,Completed,2026-07-15,2026-07-20,5,,R. Kapoor
+14,14,5,ONB-0014,SME,Rejected,Digital,Declined,2026-07-18,2026-07-22,4,High Risk Jurisdiction,M. Delgado
+15,15,7,ONB-0015,Retail,Approved,Partner,Completed,2026-07-21,2026-07-24,3,,S. Lindholm
+16,16,8,ONB-0016,SME,Rejected,Digital,Declined,2026-07-25,2026-07-28,3,Expired Business License,A. Chen
+17,17,1,ONB-0017,Retail,Approved,Branch,Completed,2026-07-28,2026-07-31,3,,R. Kapoor
+18,18,2,ONB-0018,Corporate,Approved,Relationship Manager,Completed,2026-08-03,2026-08-10,7,,M. Delgado
+19,19,4,ONB-0019,Retail,Approved,Branch,Completed,2026-08-06,2026-08-09,3,,S. Lindholm
+20,20,5,ONB-0020,SME,Approved,Digital,Completed,2026-08-08,2026-08-14,6,,A. Chen
+21,21,5,ONB-0021,Retail,Rejected,Partner,Declined,2026-08-11,2026-08-14,3,Document Mismatch,R. Kapoor
+22,22,6,ONB-0022,SME,Approved,Digital,Completed,2026-08-14,2026-08-19,5,,M. Delgado
+23,23,3,ONB-0023,SME,Rejected,Branch,Declined,2026-08-17,2026-08-22,5,Unverified Source of Funds,S. Lindholm
+24,24,7,ONB-0024,SME,Approved,Partner,Completed,2026-08-20,2026-08-25,5,,A. Chen
+25,25,8,ONB-0025,Retail,Approved,Branch,Completed,2026-08-23,2026-08-26,3,,R. Kapoor
+26,26,2,ONB-0026,SME,Rejected,Digital,Declined,2026-08-27,2026-08-30,3,Incomplete Beneficial Owner,M. Delgado
+27,27,1,ONB-0027,Corporate,Approved,Relationship Manager,Completed,2026-09-02,2026-09-07,5,,S. Lindholm
+28,28,1,ONB-0028,Retail,Approved,Digital,Completed,2026-09-05,2026-09-08,3,,A. Chen
+29,29,3,ONB-0029,Retail,Approved,Branch,Completed,2026-09-09,2026-09-12,3,,R. Kapoor
+30,30,4,ONB-0030,SME,Approved,Partner,Completed,2026-09-11,2026-09-16,5,,M. Delgado
+31,31,5,ONB-0031,SME,Rejected,Branch,Declined,2026-09-14,2026-09-17,3,Sanctions Screening Alert,S. Lindholm
+32,32,6,ONB-0032,Retail,Approved,Digital,Completed,2026-09-18,2026-09-21,3,,A. Chen
+33,33,7,ONB-0033,Corporate,Approved,Relationship Manager,Completed,2026-09-20,2026-09-26,6,,R. Kapoor
+34,34,8,ONB-0034,SME,Approved,Digital,Completed,2026-09-24,2026-09-29,5,,M. Delgado
+35,35,3,ONB-0035,SME,Rejected,Branch,Declined,2026-09-27,2026-09-29,2,Insufficient Tax Filings,S. Lindholm
+36,36,2,ONB-0036,Retail,Approved,Partner,Completed,2026-09-29,2026-10-02,3,,A. Chen
+37,37,1,ONB-0037,SME,Approved,Branch,Completed,2026-10-03,2026-10-08,5,,R. Kapoor
+38,38,2,ONB-0038,SME,Approved,Digital,Completed,2026-10-06,2026-10-11,5,,M. Delgado
+39,39,4,ONB-0039,SME,Rejected,Partner,Declined,2026-10-09,2026-10-15,6,Expired Business License,S. Lindholm
+40,40,5,ONB-0040,Retail,Rejected,Digital,Declined,2026-10-12,2026-10-14,2,Identity Verification Failed,A. Chen
+41,41,6,ONB-0041,SME,Approved,Branch,Completed,2026-10-15,2026-10-20,5,,R. Kapoor
+42,42,7,ONB-0042,Retail,Approved,Partner,Completed,2026-10-18,2026-10-21,3,,M. Delgado
+43,43,8,ONB-0043,SME,Rejected,Branch,Declined,2026-10-21,2026-10-26,5,Unverified Source of Funds,S. Lindholm
+44,44,1,ONB-0044,Retail,Approved,Digital,Completed,2026-10-24,2026-10-27,3,,A. Chen
+45,45,3,ONB-0045,SME,Approved,Partner,Completed,2026-10-27,2026-11-01,5,,R. Kapoor
+46,46,5,ONB-0046,SME,Approved,Digital,Completed,2026-10-30,2026-11-04,5,,M. Delgado
+47,47,2,ONB-0047,Corporate,Approved,Relationship Manager,Completed,2026-11-02,2026-11-08,6,,S. Lindholm
+48,48,4,ONB-0048,Retail,Approved,Partner,Completed,2026-11-05,2026-11-08,3,,A. Chen
+49,49,6,ONB-0049,SME,Approved,Branch,Completed,2026-11-08,2026-11-13,5,,R. Kapoor
+50,50,7,ONB-0050,SME,Rejected,Digital,Declined,2026-11-11,2026-11-15,4,Incomplete Beneficial Owner,M. Delgado
+51,51,8,ONB-0051,Retail,Approved,Partner,Completed,2026-11-14,2026-11-17,3,,S. Lindholm
+52,52,5,ONB-0052,SME,Rejected,Digital,Declined,2026-11-17,2026-11-21,4,High Risk Jurisdiction,A. Chen
+53,53,1,ONB-0053,Retail,Approved,Branch,Completed,2026-11-19,2026-11-22,3,,R. Kapoor
+54,54,3,ONB-0054,SME,Approved,Partner,Completed,2026-11-22,2026-11-27,5,,M. Delgado
+55,55,4,ONB-0055,SME,Pending,Branch,Submitted,2026-11-26,,13,,S. Lindholm
+56,56,2,ONB-0056,Retail,Approved,Digital,Completed,2026-11-29,2026-12-02,3,,A. Chen
+57,57,1,ONB-0057,Corporate,Approved,Relationship Manager,Completed,2026-12-01,2026-12-05,4,,R. Kapoor
+58,58,6,ONB-0058,Retail,Approved,Digital,Completed,2026-12-02,2026-12-05,3,,M. Delgado
+59,59,7,ONB-0059,SME,Under Review,Branch,Compliance Review,2026-12-03,,6,,S. Lindholm
+60,60,8,ONB-0060,SME,Pending,Partner,KYC Verified,2026-12-04,,5,,A. Chen
+61,61,5,ONB-0061,Retail,Rejected,Branch,Declined,2026-12-05,2026-12-08,3,Document Mismatch,R. Kapoor
+62,62,3,ONB-0062,SME,Under Review,Digital,Compliance Review,2026-12-06,,3,,M. Delgado
+63,63,2,ONB-0063,Retail,Pending,Partner,Submitted,2026-12-07,,2,,S. Lindholm
+64,64,4,ONB-0064,SME,Approved,Digital,Completed,2026-12-08,2026-12-09,1,,A. Chen

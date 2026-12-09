@@ -1,0 +1,9 @@
+branch_id,branch_code,branch_name,city,region,country,manager_name,opened_date,is_active
+1,BR-NYC-01,Manhattan Downtown,New York,Northeast,USA,Elena Rostova,2018-03-15,true
+2,BR-SFO-02,San Francisco Market St,San Francisco,West,USA,Marcus Vance,2019-07-01,true
+3,BR-CHI-03,Chicago Loop,Chicago,Midwest,USA,Priya Nair,2017-11-20,true
+4,BR-AUS-04,Austin Tech Hub,Austin,South,USA,Daniel Brooks,2021-02-10,true
+5,BR-MIA-05,Miami Brickell,Miami,Southeast,USA,Sofia Alvarez,2020-06-18,true
+6,BR-SEA-06,Seattle Pike Place,Seattle,Northwest,USA,Liam OConnor,2022-01-12,true
+7,BR-BOS-07,Boston Back Bay,Boston,Northeast,USA,Hannah Kim,2019-09-05,true
+8,BR-DEN-08,Denver Union Station,Denver,Mountain,USA,Carlos Mendez,2023-04-22,true

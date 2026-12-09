@@ -1,0 +1,65 @@
+customer_id,branch_id,customer_code,customer_name,customer_segment,onboarding_status,application_date,onboarding_date,rejection_reason,risk_rating,kyc_verified,monthly_income_usd,email,phone
+1,1,CUST-1001,Apex Horizon Logistics LLC,SME,Approved,2026-06-04,2026-06-09,,Low,true,95000.00,finance@apexhorizon.com,+1-212-555-0101
+2,1,CUST-1002,Clara Chen,Retail,Approved,2026-06-07,2026-06-10,,Low,true,11200.00,clara.chen@example.com,+1-212-555-0102
+3,3,CUST-1003,Midwest Steel Fabricators,SME,Rejected,2026-06-11,,Incomplete Beneficial Owner,High,false,64000.00,ops@midweststeel.com,+1-312-555-0103
+4,5,CUST-1004,Mateo Silva,Retail,Rejected,2026-06-14,,Identity Verification Failed,High,false,4200.00,mateo.silva@example.com,+1-305-555-0104
+5,2,CUST-1005,Pacific BioLabs Inc,Corporate,Approved,2026-06-16,2026-06-22,,Low,true,420000.00,treasury@pacificbiolabs.io,+1-415-555-0105
+6,4,CUST-1006,LoneStar Cloud Systems,SME,Approved,2026-06-19,2026-06-24,,Medium,true,78000.00,billing@lonestarcloud.io,+1-512-555-0106
+7,5,CUST-1007,Coral Gables Imports,SME,Rejected,2026-06-22,,Sanctions Screening Alert,High,false,51000.00,compliance@cgimports.com,+1-305-555-0107
+8,6,CUST-1008,Nora Lindqvist,Retail,Approved,2026-06-26,2026-06-29,,Low,true,9400.00,nora.l@example.com,+1-206-555-0108
+9,1,CUST-1009,Aurelia Capital Partners,Corporate,Approved,2026-07-02,2026-07-08,,Low,true,680000.00,cfo@aureliacapital.com,+1-212-555-0109
+10,2,CUST-1010,Ethan Wright,Retail,Approved,2026-07-05,2026-07-08,,Low,true,14500.00,ethan.wright@example.com,+1-415-555-0110
+11,3,CUST-1011,Great Lakes Freight Co,SME,Rejected,2026-07-09,,Insufficient Tax Filings,Medium,false,47000.00,ar@glfreight.com,+1-312-555-0111
+12,3,CUST-1012,Olivia Harper,Retail,Approved,2026-07-12,2026-07-15,,Low,true,7800.00,olivia.h@example.com,+1-312-555-0112
+13,4,CUST-1013,RedRiver Robotics,SME,Approved,2026-07-15,2026-07-20,,Low,true,112000.00,ap@redriverrobotics.com,+1-512-555-0113
+14,5,CUST-1014,Biscayne Marine Services,SME,Rejected,2026-07-18,,High Risk Jurisdiction,High,false,58000.00,admin@biscaynemarine.com,+1-305-555-0114
+15,7,CUST-1015,Samuel Osei,Retail,Approved,2026-07-21,2026-07-24,,Low,true,10600.00,samuel.osei@example.com,+1-617-555-0115
+16,8,CUST-1016,FrontRange Outfitters,SME,Rejected,2026-07-25,,Expired Business License,Medium,false,32000.00,hello@frontrange.co,+1-303-555-0116
+17,1,CUST-1017,Maya Patel,Retail,Approved,2026-07-28,2026-07-31,,Low,true,13200.00,maya.patel@example.com,+1-212-555-0117
+18,2,CUST-1018,Vanguard Semiconductor Corp,Corporate,Approved,2026-08-03,2026-08-10,,Low,true,890000.00,treasury@vanguardsemi.com,+1-415-555-0118
+19,4,CUST-1019,Zoe Martinez,Retail,Approved,2026-08-06,2026-08-09,,Low,true,8900.00,zoe.m@example.com,+1-512-555-0119
+20,5,CUST-1020,Tropical Sun Ventures,SME,Approved,2026-08-08,2026-08-14,,Medium,true,61000.00,finance@tropicalsun.com,+1-305-555-0120
+21,5,CUST-1021,Lucas Fernandez,Retail,Rejected,2026-08-11,,Document Mismatch,High,false,3800.00,lucas.f@example.com,+1-305-555-0121
+22,6,CUST-1022,Cascade CleanTech LLC,SME,Approved,2026-08-14,2026-08-19,,Low,true,84000.00,accounts@cascadeclean.io,+1-206-555-0122
+23,3,CUST-1023,Windy City Artisans,SME,Rejected,2026-08-17,,Unverified Source of Funds,High,false,29000.00,owner@windyartisans.com,+1-312-555-0123
+24,7,CUST-1024,Beacon Hill Biotech,SME,Approved,2026-08-20,2026-08-25,,Low,true,135000.00,finance@beaconbiotech.com,+1-617-555-0124
+25,8,CUST-1025,Chloe Bennett,Retail,Approved,2026-08-23,2026-08-26,,Low,true,9800.00,chloe.b@example.com,+1-303-555-0125
+26,2,CUST-1026,BayArea Mobility Co,SME,Rejected,2026-08-27,,Incomplete Beneficial Owner,Medium,false,44000.00,legal@bayareamobility.com,+1-415-555-0126
+27,1,CUST-1027,Hudson River Trading House,Corporate,Approved,2026-09-02,2026-09-07,,Low,true,750000.00,desk@hudsonhouse.com,+1-212-555-0127
+28,1,CUST-1028,Liam Carter,Retail,Approved,2026-09-05,2026-09-08,,Low,true,11900.00,liam.carter@example.com,+1-212-555-0128
+29,3,CUST-1029,Noah Jenkins,Retail,Approved,2026-09-09,2026-09-12,,Low,true,7200.00,noah.j@example.com,+1-312-555-0129
+30,4,CUST-1030,Silicon Hills Analytics,SME,Approved,2026-09-11,2026-09-16,,Low,true,125000.00,finance@siliconhills.ai,+1-512-555-0130
+31,5,CUST-1031,Miami Global Imports,SME,Rejected,2026-09-14,,Sanctions Screening Alert,High,false,73000.00,trade@miamiglobal.com,+1-305-555-0131
+32,6,CUST-1032,Ava Johansson,Retail,Approved,2026-09-18,2026-09-21,,Low,true,10400.00,ava.j@example.com,+1-206-555-0132
+33,7,CUST-1033,Charles River Ventures,Corporate,Approved,2026-09-20,2026-09-26,,Low,true,540000.00,ops@charlesrivervc.com,+1-617-555-0133
+34,8,CUST-1034,Rocky Mountain Solar,SME,Approved,2026-09-24,2026-09-29,,Medium,true,67000.00,ap@rockysolar.com,+1-303-555-0134
+35,3,CUST-1035,Lakefront Hospitality Group,SME,Rejected,2026-09-27,,Insufficient Tax Filings,Medium,false,38000.00,acct@lakefronthosp.com,+1-312-555-0135
+36,2,CUST-1036,Sophia Nakamura,Retail,Approved,2026-09-29,2026-10-02,,Low,true,15600.00,sophia.n@example.com,+1-415-555-0136
+37,1,CUST-1037,Emerald Street Retail Group,SME,Approved,2026-10-03,2026-10-08,,Low,true,91000.00,finance@emeraldretail.com,+1-212-555-0137
+38,2,CUST-1038,Golden Gate FinTech,SME,Approved,2026-10-06,2026-10-11,,Low,true,142000.00,treasury@ggfintech.io,+1-415-555-0138
+39,4,CUST-1039,Travis County Builders,SME,Rejected,2026-10-09,,Expired Business License,Medium,false,49000.00,billing@tcbuilders.com,+1-512-555-0139
+40,5,CUST-1040,Isabella Torres,Retail,Rejected,2026-10-12,,Identity Verification Failed,High,false,4900.00,isabella.t@example.com,+1-305-555-0140
+41,6,CUST-1041,Emerald Sound Systems,SME,Approved,2026-10-15,2026-10-20,,Low,true,76000.00,ops@emeraldsound.com,+1-206-555-0141
+42,7,CUST-1042,Oliver Grant,Retail,Approved,2026-10-18,2026-10-21,,Low,true,12100.00,oliver.g@example.com,+1-617-555-0142
+43,8,CUST-1043,Mile High Logistics,SME,Rejected,2026-10-21,,Unverified Source of Funds,High,false,53000.00,dispatch@milehighlog.com,+1-303-555-0143
+44,1,CUST-1044,Amelia Foster,Retail,Approved,2026-10-24,2026-10-27,,Low,true,10800.00,amelia.f@example.com,+1-212-555-0144
+45,3,CUST-1045,Dearborn Packaging Corp,SME,Approved,2026-10-27,2026-11-01,,Medium,true,88000.00,ap@dearbornpack.com,+1-312-555-0145
+46,5,CUST-1046,Atlantic Freight Brokers,SME,Approved,2026-10-30,2026-11-04,,Medium,true,79000.00,acct@atlanticfreight.com,+1-305-555-0146
+47,2,CUST-1047,Sierra Cloud Infrastructure,Corporate,Approved,2026-11-02,2026-11-08,,Low,true,610000.00,cfo@sierracloud.io,+1-415-555-0147
+48,4,CUST-1048,Jackson Reed,Retail,Approved,2026-11-05,2026-11-08,,Low,true,9100.00,jackson.r@example.com,+1-512-555-0148
+49,6,CUST-1049,Puget Sound Marine,SME,Approved,2026-11-08,2026-11-13,,Low,true,103000.00,finance@pugetmarine.com,+1-206-555-0149
+50,7,CUST-1050,Cambridge MedTech Labs,SME,Rejected,2026-11-11,,Incomplete Beneficial Owner,Medium,false,69000.00,legal@cambridgemedtech.com,+1-617-555-0150
+51,8,CUST-1051,Harper Collinsworth,Retail,Approved,2026-11-14,2026-11-17,,Low,true,8400.00,harper.c@example.com,+1-303-555-0151
+52,5,CUST-1052,South Beach Hospitality,SME,Rejected,2026-11-17,,High Risk Jurisdiction,High,false,46000.00,ops@southbeachhosp.com,+1-305-555-0152
+53,1,CUST-1053,Benjamin Brooks,Retail,Approved,2026-11-19,2026-11-22,,Low,true,13900.00,ben.brooks@example.com,+1-212-555-0153
+54,3,CUST-1054,Prairie Grain Exports,SME,Approved,2026-11-22,2026-11-27,,Medium,true,118000.00,finance@prairiegrain.com,+1-312-555-0154
+55,4,CUST-1055,Austin BioAnalytics,SME,Pending,2026-11-26,,,Low,true,94000.00,ap@austinbio.io,+1-512-555-0155
+56,2,CUST-1056,Evelyn Park,Retail,Approved,2026-11-29,2026-12-02,,Low,true,16400.00,evelyn.park@example.com,+1-415-555-0156
+57,1,CUST-1057,Metro Energy Solutions,Corporate,Approved,2026-12-01,2026-12-05,,Low,true,520000.00,treasury@metroenergy.com,+1-212-555-0157
+58,6,CUST-1058,Ryan Gallagher,Retail,Approved,2026-12-02,2026-12-05,,Low,true,11100.00,ryan.g@example.com,+1-206-555-0158
+59,7,CUST-1059,New England Robotics,SME,Under Review,2026-12-03,,,Medium,true,127000.00,finance@nerobotics.com,+1-617-555-0159
+60,8,CUST-1060,Summit Alpine Gear,SME,Pending,2026-12-04,,,Low,true,55000.00,acct@summitalpine.com,+1-303-555-0160
+61,5,CUST-1061,Diego Morales,Retail,Rejected,2026-12-05,,Document Mismatch,High,false,5100.00,diego.m@example.com,+1-305-555-0161
+62,3,CUST-1062,NorthShore Logistics,SME,Under Review,2026-12-06,,,Medium,true,82000.00,ops@northshorelog.com,+1-312-555-0162
+63,2,CUST-1063,Grace Lin,Retail,Pending,2026-12-07,,,Low,true,12800.00,grace.lin@example.com,+1-415-555-0163
+64,4,CUST-1064,Capitol Hill Ventures,SME,Approved,2026-12-08,2026-12-09,,Low,true,148000.00,cfo@capitolhillvc.com,+1-512-555-0164

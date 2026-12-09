@@ -1,0 +1,91 @@
+transaction_id,customer_id,branch_id,reference_code,transaction_date,transaction_type,amount,currency,channel,status,description
+1,18,2,TX-2026-0001,2026-08-15 10:12:00,Deposit,1250000.00,USD,Web,Completed,Initial treasury funding
+2,18,2,TX-2026-0002,2026-09-10 14:30:00,Transfer,950000.00,USD,Web,Completed,Equipment supplier settlement
+3,18,2,TX-2026-0003,2026-10-22 09:45:00,FX,750000.00,USD,Branch,Completed,EUR/USD hedging settlement
+4,18,2,TX-2026-0004,2026-11-18 16:05:00,Payment,500000.00,USD,Web,Completed,Wafer fab milestone payment
+5,9,1,TX-2026-0005,2026-07-12 11:00:00,Deposit,1100000.00,USD,Branch,Completed,Fund LP capital call deposit
+6,9,1,TX-2026-0006,2026-08-24 15:20:00,Transfer,820000.00,USD,Web,Completed,Portfolio wire transfer
+7,9,1,TX-2026-0007,2026-10-05 13:10:00,Payment,550000.00,USD,Web,Completed,Custodian settlement
+8,9,1,TX-2026-0008,2026-11-29 10:40:00,Deposit,350000.00,USD,Web,Completed,Quarterly distribution inflow
+9,27,1,TX-2026-0009,2026-09-10 09:15:00,Deposit,980000.00,USD,Web,Completed,Margin collateral deposit
+10,27,1,TX-2026-0010,2026-10-14 14:55:00,FX,760000.00,USD,Web,Completed,Cross-currency liquidity swap
+11,27,1,TX-2026-0011,2026-11-25 11:30:00,Transfer,600000.00,USD,Branch,Completed,Clearing house settlement
+12,27,1,TX-2026-0012,2026-12-03 16:40:00,Transfer,250000.00,USD,Web,Pending,Pending intraday settlement
+13,47,2,TX-2026-0013,2026-11-10 10:05:00,Loan Disbursement,850000.00,USD,Branch,Completed,Data center expansion facility
+14,47,2,TX-2026-0014,2026-11-21 12:45:00,Payment,620000.00,USD,Web,Completed,GPU cluster procurement
+15,47,2,TX-2026-0015,2026-12-04 15:15:00,Deposit,450000.00,USD,Web,Completed,Enterprise annual contract receipts
+16,5,2,TX-2026-0016,2026-06-25 11:20:00,Deposit,650000.00,USD,Web,Completed,Series B tranche deposit
+17,5,2,TX-2026-0017,2026-08-05 14:10:00,Payment,490000.00,USD,Web,Completed,Clinical trial vendor payment
+18,5,2,TX-2026-0018,2026-10-18 09:50:00,Transfer,450000.00,USD,Branch,Completed,Lab equipment lease payoff
+19,33,7,TX-2026-0019,2026-09-28 10:30:00,Deposit,700000.00,USD,Branch,Completed,Venture fund inflow
+20,33,7,TX-2026-0020,2026-11-04 13:20:00,Transfer,580000.00,USD,Web,Completed,Portfolio Series A disbursement
+21,57,1,TX-2026-0021,2026-12-06 09:00:00,Deposit,560000.00,USD,Web,Completed,Grid project escrow deposit
+22,57,1,TX-2026-0022,2026-12-08 15:45:00,Payment,400000.00,USD,Web,Completed,Turbine vendor wire
+23,1,1,TX-2026-0023,2026-06-15 10:15:00,Deposit,185000.00,USD,Web,Completed,Freight receivables
+24,1,1,TX-2026-0024,2026-08-19 11:40:00,Payment,92000.00,USD,Web,Completed,Fleet fuel & maintenance
+25,1,1,TX-2026-0025,2026-10-12 16:20:00,Transfer,115000.00,USD,Mobile,Completed,Warehouse payroll funding
+26,6,4,TX-2026-0026,2026-07-03 09:30:00,Deposit,140000.00,USD,Web,Completed,SaaS enterprise billing
+27,6,4,TX-2026-0027,2026-09-14 14:15:00,Payment,68000.00,USD,Web,Completed,Cloud hosting invoice
+28,13,4,TX-2026-0028,2026-07-26 11:05:00,Loan Disbursement,220000.00,USD,Branch,Completed,Robotics assembly line loan
+29,13,4,TX-2026-0029,2026-09-22 15:30:00,Payment,110000.00,USD,Web,Completed,Component import settlement
+30,13,4,TX-2026-0030,2026-11-12 12:10:00,Deposit,195000.00,USD,Web,Completed,OEM milestone invoice
+31,20,5,TX-2026-0031,2026-08-20 13:50:00,Deposit,130000.00,USD,Branch,Completed,Wholesale receivables
+32,20,5,TX-2026-0032,2026-10-08 10:25:00,FX,84000.00,USD,Web,Completed,Supplier FX settlement
+33,22,6,TX-2026-0033,2026-08-25 09:45:00,Deposit,165000.00,USD,Web,Completed,CleanTech grant disbursement
+34,22,6,TX-2026-0034,2026-10-30 16:00:00,Transfer,98000.00,USD,Web,Completed,R&D contractor payment
+35,24,7,TX-2026-0035,2026-09-03 11:15:00,Deposit,245000.00,USD,Web,Completed,Biotech licensing fee
+36,24,7,TX-2026-0036,2026-11-09 14:40:00,Payment,128000.00,USD,Web,Completed,Reagent supply invoice
+37,30,4,TX-2026-0037,2026-09-20 10:00:00,Deposit,210000.00,USD,Web,Completed,Analytics platform ARR
+38,30,4,TX-2026-0038,2026-11-15 15:25:00,Transfer,105000.00,USD,Mobile,Completed,Bonus & tax reserve transfer
+39,34,8,TX-2026-0039,2026-10-04 09:35:00,Loan Disbursement,175000.00,USD,Branch,Completed,Solar panel inventory financing
+40,34,8,TX-2026-0040,2026-11-28 13:15:00,Payment,89000.00,USD,Web,Completed,Installation partner payout
+41,37,1,TX-2026-0041,2026-10-14 11:50:00,Deposit,152000.00,USD,Branch,Completed,Store revenue sweep
+42,37,1,TX-2026-0042,2026-12-01 16:30:00,Payment,74000.00,USD,Web,Completed,Holiday inventory restock
+43,38,2,TX-2026-0043,2026-10-19 10:20:00,Deposit,290000.00,USD,Web,Completed,Platform settlement reserve
+44,38,2,TX-2026-0044,2026-11-24 14:05:00,Transfer,160000.00,USD,Web,Completed,Partner bank sweep
+45,38,2,TX-2026-0045,2026-12-05 11:10:00,Transfer,45000.00,USD,Web,Failed,Beneficiary account closed
+46,41,6,TX-2026-0046,2026-10-25 12:30:00,Deposit,118000.00,USD,Web,Completed,Audio hardware receivables
+47,45,3,TX-2026-0047,2026-11-06 09:40:00,Deposit,142000.00,USD,Branch,Completed,Packaging contract deposit
+48,46,5,TX-2026-0048,2026-11-11 15:00:00,FX,112000.00,USD,Web,Completed,LATAM carrier settlement
+49,49,6,TX-2026-0049,2026-11-18 10:55:00,Deposit,198000.00,USD,Branch,Completed,Marine charter contract
+50,54,3,TX-2026-0050,2026-12-02 13:45:00,Deposit,225000.00,USD,Web,Completed,Grain export letter of credit
+51,2,1,TX-2026-0051,2026-06-18 09:15:00,Deposit,12500.00,USD,Mobile,Completed,Salary direct deposit
+52,2,1,TX-2026-0052,2026-07-22 17:30:00,Payment,3400.00,USD,Mobile,Completed,Rent & utilities payment
+53,2,1,TX-2026-0053,2026-09-15 12:10:00,Withdrawal,1200.00,USD,ATM,Completed,ATM cash withdrawal
+54,8,6,TX-2026-0054,2026-07-04 10:20:00,Deposit,9800.00,USD,Mobile,Completed,Payroll credit
+55,8,6,TX-2026-0055,2026-08-19 18:05:00,Payment,2650.00,USD,Web,Completed,Online retail purchase
+56,10,2,TX-2026-0056,2026-07-14 11:45:00,Deposit,18500.00,USD,Web,Completed,Brokerage transfer in
+57,10,2,TX-2026-0057,2026-09-28 14:20:00,Transfer,7500.00,USD,Mobile,Completed,Family transfer
+58,12,3,TX-2026-0058,2026-07-20 08:50:00,Deposit,6400.00,USD,Mobile,Completed,Monthly payroll
+59,12,3,TX-2026-0059,2026-10-03 16:15:00,Withdrawal,800.00,USD,ATM,Completed,ATM withdrawal
+60,15,7,TX-2026-0060,2026-08-01 10:10:00,Deposit,11200.00,USD,Mobile,Completed,Salary deposit
+61,15,7,TX-2026-0061,2026-10-15 13:35:00,Payment,4100.00,USD,Web,Completed,Tuition installment
+62,17,1,TX-2026-0062,2026-08-07 09:25:00,Deposit,15600.00,USD,Web,Completed,Consulting retainer
+63,17,1,TX-2026-0063,2026-11-02 15:40:00,Transfer,5200.00,USD,Mobile,Reversed,Duplicate P2P transfer reversed
+64,19,4,TX-2026-0064,2026-08-18 11:00:00,Deposit,8900.00,USD,Mobile,Completed,Direct deposit
+65,25,8,TX-2026-0065,2026-09-02 12:30:00,Deposit,10400.00,USD,Mobile,Completed,Savings transfer in
+66,28,1,TX-2026-0066,2026-09-14 10:45:00,Deposit,14200.00,USD,Web,Completed,Bonus deposit
+67,29,3,TX-2026-0067,2026-09-21 15:10:00,Payment,2900.00,USD,Mobile,Completed,Mortgage payment
+68,32,6,TX-2026-0068,2026-09-29 09:05:00,Deposit,11800.00,USD,Mobile,Completed,Salary credit
+69,36,2,TX-2026-0069,2026-10-09 14:50:00,Deposit,22500.00,USD,Web,Completed,RSU sale proceeds
+70,42,7,TX-2026-0070,2026-10-27 11:20:00,Deposit,13100.00,USD,Mobile,Completed,Payroll credit
+71,44,1,TX-2026-0071,2026-11-03 16:40:00,Payment,4850.00,USD,Web,Completed,Travel booking
+72,48,4,TX-2026-0072,2026-11-14 10:15:00,Deposit,9500.00,USD,Mobile,Completed,Salary deposit
+73,51,8,TX-2026-0073,2026-11-23 13:25:00,Withdrawal,1500.00,USD,ATM,Completed,Cash withdrawal
+74,53,1,TX-2026-0074,2026-11-28 09:55:00,Deposit,17200.00,USD,Mobile,Completed,Annual bonus credit
+75,56,2,TX-2026-0075,2026-12-05 12:00:00,Deposit,19800.00,USD,Web,Completed,Investment transfer
+76,58,6,TX-2026-0076,2026-12-07 14:35:00,Payment,3250.00,USD,Mobile,Completed,Utility & auto lease
+77,64,4,TX-2026-0077,2026-12-09 10:10:00,Deposit,240000.00,USD,Web,Completed,Venture fund initial capital
+78,45,3,TX-2026-0078,2026-11-20 14:15:00,Payment,76500.00,USD,Web,Completed,Corrugated paper supplier invoice
+79,46,5,TX-2026-0079,2026-11-27 11:35:00,Transfer,64000.00,USD,Branch,Completed,Port customs broker settlement
+80,49,6,TX-2026-0080,2026-12-01 09:40:00,Payment,83000.00,USD,Web,Completed,Vessel dry-dock maintenance
+81,54,3,TX-2026-0081,2026-12-06 15:05:00,FX,118000.00,USD,Web,Completed,CAD/USD grain hedge settlement
+82,33,7,TX-2026-0082,2026-12-04 12:50:00,Payment,145000.00,USD,Web,Completed,Legal & audit retainer
+83,28,1,TX-2026-0083,2026-10-18 17:10:00,Payment,3950.00,USD,Mobile,Completed,Apartment lease autopay
+84,36,2,TX-2026-0084,2026-11-11 13:25:00,Transfer,8200.00,USD,Mobile,Completed,Brokerage sweep
+85,42,7,TX-2026-0085,2026-11-19 16:00:00,Withdrawal,1100.00,USD,ATM,Completed,ATM cash withdrawal
+86,25,8,TX-2026-0086,2026-10-22 10:30:00,Payment,2850.00,USD,Web,Completed,Insurance annual premium
+87,19,4,TX-2026-0087,2026-11-08 09:20:00,Withdrawal,950.00,USD,ATM,Completed,ATM withdrawal
+88,32,6,TX-2026-0088,2026-11-16 14:45:00,Payment,3100.00,USD,Mobile,Completed,Healthcare deductible payment
+89,48,4,TX-2026-0089,2026-12-03 11:55:00,Transfer,4200.00,USD,Mobile,Pending,Scheduled external ACH transfer
+90,51,8,TX-2026-0090,2026-12-06 16:20:00,Deposit,8600.00,USD,Mobile,Completed,Year-end payroll credit
